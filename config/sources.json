@@ -1,0 +1,130 @@
+{
+  "sources": [
+    {
+      "source_name": "Acta Materialia",
+      "publisher": "Elsevier",
+      "rss_url": "https://rss.sciencedirect.com/publication/science/13596454",
+      "homepage": "https://www.sciencedirect.com/journal/acta-materialia",
+      "category": "Level 3：Acta层",
+      "priority": 30,
+      "enabled": true
+    },
+    {
+      "source_name": "Scripta Materialia",
+      "publisher": "Elsevier",
+      "rss_url": "https://rss.sciencedirect.com/publication/science/13596462",
+      "homepage": "https://www.sciencedirect.com/journal/scripta-materialia",
+      "category": "Level 3：Acta层",
+      "priority": 31,
+      "enabled": true
+    },
+    {
+      "source_name": "Materialia",
+      "publisher": "Elsevier",
+      "rss_url": "https://rss.sciencedirect.com/publication/science/25891529",
+      "homepage": "https://www.sciencedirect.com/journal/materialia",
+      "category": "Level 3：Acta层",
+      "priority": 32,
+      "enabled": true
+    },
+    {
+      "source_name": "Materials Science and Engineering A",
+      "publisher": "Elsevier",
+      "rss_url": "https://rss.sciencedirect.com/publication/science/09215093",
+      "homepage": "https://www.sciencedirect.com/journal/materials-science-and-engineering-a",
+      "category": "Level 4：专业领域层",
+      "priority": 40,
+      "enabled": true
+    },
+    {
+      "source_name": "Materials & Design",
+      "publisher": "Elsevier",
+      "rss_url": "https://rss.sciencedirect.com/publication/science/02641275",
+      "homepage": "https://www.sciencedirect.com/journal/materials-and-design",
+      "category": "Level 4：专业领域层",
+      "priority": 41,
+      "enabled": true
+    },
+    {
+      "source_name": "Journal of Alloys and Compounds",
+      "publisher": "Elsevier",
+      "rss_url": "https://rss.sciencedirect.com/publication/science/09258388",
+      "homepage": "https://www.sciencedirect.com/journal/journal-of-alloys-and-compounds",
+      "category": "Level 4：专业领域层",
+      "priority": 42,
+      "enabled": true
+    },
+    {
+      "source_name": "Metallurgical and Materials Transactions A",
+      "publisher": "Springer",
+      "rss_url": "https://link.springer.com/search.rss?facet-journal-id=11661&sortOrder=newestFirst",
+      "homepage": "https://link.springer.com/journal/11661",
+      "category": "Level 4：专业领域层",
+      "priority": 43,
+      "enabled": true
+    },
+    {
+      "source_name": "Journal of Materials Research and Technology",
+      "publisher": "Elsevier",
+      "rss_url": "https://rss.sciencedirect.com/publication/science/22387854",
+      "homepage": "https://www.sciencedirect.com/journal/journal-of-materials-research-and-technology",
+      "category": "Level 4：专业领域层",
+      "priority": 44,
+      "enabled": true
+    },
+    {
+      "source_name": "Journal of Magnesium and Alloys",
+      "publisher": "Elsevier",
+      "rss_url": "https://rss.sciencedirect.com/publication/science/22139567",
+      "homepage": "https://www.sciencedirect.com/journal/journal-of-magnesium-and-alloys",
+      "category": "Level 4：专业领域层",
+      "priority": 50,
+      "enabled": true
+    },
+    {
+      "source_name": "Intermetallics",
+      "publisher": "Elsevier",
+      "rss_url": "https://rss.sciencedirect.com/publication/science/09669795",
+      "homepage": "https://www.sciencedirect.com/journal/intermetallics",
+      "category": "Level 4：专业领域层",
+      "priority": 51,
+      "enabled": true
+    },
+    {
+      "source_name": "Corrosion Science",
+      "publisher": "Elsevier",
+      "rss_url": "https://rss.sciencedirect.com/publication/science/0010938X",
+      "homepage": "https://www.sciencedirect.com/journal/corrosion-science",
+      "category": "Level 4：专业领域层",
+      "priority": 52,
+      "enabled": true
+    },
+    {
+      "source_name": "Progress in Materials Science",
+      "publisher": "Elsevier",
+      "rss_url": "https://rss.sciencedirect.com/publication/science/00796425",
+      "homepage": "https://www.sciencedirect.com/journal/progress-in-materials-science",
+      "category": "Level 2：综述层",
+      "priority": 20,
+      "enabled": true
+    },
+    {
+      "source_name": "Materials Today",
+      "publisher": "Elsevier",
+      "rss_url": "https://rss.sciencedirect.com/publication/science/13697021",
+      "homepage": "https://www.sciencedirect.com/journal/materials-today",
+      "category": "Level 2：综述层",
+      "priority": 21,
+      "enabled": true
+    },
+    {
+      "source_name": "arXiv",
+      "publisher": "arXiv",
+      "rss_url": "https://export.arxiv.org/api/query",
+      "homepage": "https://arxiv.org/",
+      "category": "Level 5：预印本层",
+      "priority": 90,
+      "enabled": true
+    }
+  ]
+}
