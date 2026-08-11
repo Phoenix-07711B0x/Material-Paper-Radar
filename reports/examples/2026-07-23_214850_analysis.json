@@ -1,0 +1,176 @@
+﻿{
+  "generated_at": "2026-07-23T21:49:46",
+  "count": 5,
+  "papers": [
+    {
+      "title": "Solute-defect interaction and oxidation govern high-temperature low-cycle fatigue in Mo-added CoCrNi-based multi-principal element alloy",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1359645426006336?dgcid=rss_sd_all",
+      "source": "Acta Materialia",
+      "doi": "",
+      "publisher": "Elsevier",
+      "category": "Level 3：Acta层",
+      "priority": 30,
+      "one_sentence_summary": "在高温低周疲劳条件下，添加钼的CoCrNi基多主元合金的失效机制由溶质原子与缺陷的相互作用以及氧化行为共同主导。",
+      "research_problem": "多主元合金在高温低周疲劳下的微观失效机制尚不明确，特别是溶质原子（如Mo）对位错运动和氧化的影响，这对设计耐高温疲劳合金至关重要。",
+      "core_mechanism": "Mo原子作为溶质原子，与位错发生交互作用（如钉扎位错），同时影响氧化层的形成和稳定性，从而改变疲劳裂纹的萌生和扩展行为。",
+      "materials_knowledge": "论文涉及固溶强化（Mo原子阻碍位错运动）、位错滑移与攀移、以及氧化对疲劳性能的影响。这些与标准知识点中的固溶强化、位错理论、扩散等概念相关。",
+      "exam_points": "固溶强化、位错滑移与攀移、扩散对氧化行为的影响",
+      "engineering_value": "该研究为开发高温环境下长寿命的多主元合金提供了微观设计思路，但距离产业化还需解决成分优化和成本控制等问题。",
+      "learning_order": "先复习固溶强化和位错理论，再理解Mo原子与位错的交互作用，最后思考氧化如何影响疲劳寿命。",
+      "score": 85,
+      "key_terms": [
+        "Solute-defect interaction (溶质-缺陷相互作用) — 溶质原子与位错等晶体缺陷的交互作用，影响材料力学性能。",
+        "High-temperature low-cycle fatigue (高温低周疲劳) — 在高温和大应变幅循环载荷下材料失效的过程。",
+        "Multi-principal element alloy (多主元合金) — 由多种主要元素组成的高熵合金，具有独特性能。"
+      ],
+      "score_breakdown": {
+        "材料基础价值": 8,
+        "微观机理深度": 9,
+        "工程应用价值": 7,
+        "考研大纲相关度": 6,
+        "前沿学术价值": 9
+      },
+      "target_knowledge_mapping": {
+        "chapter_name": "无对应基础知识点",
+        "specific_concept": "无对应基础知识点",
+        "academic_reason": "模型输出的章节不在标准知识点列表中，已按规则判定为无对应基础知识点。"
+      }
+    },
+    {
+      "title": "Stress field modification near linear complexions increases the effective obstacle size and strengthening effect",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1359646226003325?dgcid=rss_sd_all",
+      "source": "Scripta Materialia",
+      "doi": "",
+      "publisher": "Elsevier",
+      "category": "Level 3：Acta层",
+      "priority": 31,
+      "one_sentence_summary": "这篇论文发现，在晶界附近形成的线性复杂层（一种特殊的界面结构）会改变周围的应力场，使得这些复杂层看起来比实际尺寸更大，从而更有效地阻碍位错运动，提高材料的强度。",
+      "research_problem": "传统强化机制（如Orowan强化）假设障碍物尺寸固定，但实际中界面附近的复杂层可能通过应力场相互作用改变有效障碍尺寸。论文试图揭示这种应力场修改如何影响强化效果，为设计更强材料提供新思路。",
+      "core_mechanism": "线性复杂层（一种界面相变产物）在晶界处形成后，其与基体的弹性模量差异导致局部应力场重新分布。这种应力场修改使得位错在滑移时感受到的障碍有效尺寸增大，从而需要更高的应力才能绕过或切过障碍，产生额外的强化效果。",
+      "materials_knowledge": "该论文核心涉及线缺陷（位错）与面缺陷（晶界、相界）的交互作用，以及应力场对位错运动的影响。具体对应知识点：位错滑移、Orowan强化（位错绕过障碍物）、晶界强化、共格/半共格界面（线性复杂层可能具有共格或半共格界面）。",
+      "exam_points": "位错滑移与强化机制（Orowan强化、晶界强化）、界面结构（共格/半共格界面）、应力场对位错运动的影响",
+      "engineering_value": "该机制可用于设计高强度合金，通过调控晶界处线性复杂层的形成来优化强化效果。目前处于基础研究阶段，距离产业化还需验证在工程合金中的可控制备和长期稳定性。",
+      "learning_order": "先复习《材料科学基础》中位错与强化机制（Orowan强化、晶界强化），再理解界面应力场概念，然后阅读论文中线性复杂层如何修改应力场，最后思考如何利用该机制设计新材料。",
+      "score": 8,
+      "key_terms": [
+        "Linear complexions (线性复杂层) — 晶界处形成的具有特定结构和成分的界面相，可视为一种特殊的界面缺陷",
+        "Effective obstacle size (有效障碍尺寸) — 位错感受到的障碍物实际阻碍范围，受应力场影响可能大于几何尺寸",
+        "Orowan strengthening (Orowan强化) — 位错绕过不可变形颗粒时所需的临界应力，与颗粒间距和尺寸有关"
+      ],
+      "score_breakdown": {
+        "材料基础价值": 8,
+        "微观机理深度": 9,
+        "工程应用价值": 7,
+        "考研大纲相关度": 8,
+        "前沿学术价值": 9
+      },
+      "target_knowledge_mapping": {
+        "chapter_name": "线缺陷与面缺陷（位错与界面理论）",
+        "specific_concept": "位错滑移、Orowan强化、晶界、共格/半共格界面",
+        "academic_reason": "论文研究线性复杂层（一种界面结构）对位错运动的阻碍作用，涉及位错与界面的交互作用，以及应力场修改导致的强化效果，直接对应位错理论中的强化机制和界面结构概念。"
+      }
+    },
+    {
+      "title": "Ni diffusion in the equiatomic CoFeMnNiV high-entropy alloy: Unexpected impact of second-phase precipitation on bulk diffusion rates",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1359645426006440?dgcid=rss_sd_all",
+      "source": "Acta Materialia",
+      "doi": "",
+      "publisher": "Elsevier",
+      "category": "Level 3：Acta层",
+      "priority": 30,
+      "one_sentence_summary": "这篇论文发现，在CoFeMnNiV高熵合金中，第二相析出会意外地加速镍原子的扩散，而不是像通常那样阻碍扩散。",
+      "research_problem": "论文试图解决高熵合金中第二相析出对扩散行为的影响机制问题，这对于理解合金的微观结构稳定性和高温性能至关重要。",
+      "core_mechanism": "第二相析出改变了基体中的成分分布和缺陷浓度，可能通过引入额外的扩散通道（如相界）或改变空位浓度来加速镍的扩散。",
+      "materials_knowledge": "该论文涉及扩散机制（空位扩散、间隙扩散）以及第二相析出对扩散的影响，与教材中“固体中的扩散”章节中关于缺陷和成分对扩散影响的知识点对应。",
+      "exam_points": "空位扩散机制，扩散激活能，第二相析出对扩散的影响",
+      "engineering_value": "该研究有助于优化高熵合金的热处理工艺和高温应用，但距离产业化还需进一步验证合金的整体性能。",
+      "learning_order": "先复习教材中扩散的基本定律和机制，再理解第二相析出对扩散的影响，最后思考如何利用这一现象调控合金性能。",
+      "score": 8,
+      "key_terms": [
+        "High-entropy alloy (高熵合金) — 由多种主元组成的合金，具有独特的微观结构和性能。",
+        "Second-phase precipitation (第二相析出) — 从基体中析出的新相，通常影响材料的力学和扩散行为。",
+        "Bulk diffusion (体扩散) — 原子在晶体内部的长程迁移，受缺陷和成分影响。"
+      ],
+      "score_breakdown": {
+        "材料基础价值": 8,
+        "微观机理深度": 9,
+        "工程应用价值": 7,
+        "考研大纲相关度": 8,
+        "前沿学术价值": 9
+      },
+      "target_knowledge_mapping": {
+        "chapter_name": "固体中的扩散",
+        "specific_concept": "空位扩散、扩散激活能、温度/缺陷/成分对扩散的影响",
+        "academic_reason": "论文研究Ni在CoFeMnNiV高熵合金中的扩散，涉及空位扩散机制，并发现第二相析出通过改变成分和缺陷分布影响扩散速率，与教材中扩散影响因素的知识点直接对应。"
+      }
+    },
+    {
+      "title": "500 °C-resistant Al alloys achieved by additive manufacturing",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126002993?dgcid=rss_sd_all",
+      "source": "Materials Today",
+      "doi": "",
+      "publisher": "Elsevier",
+      "category": "Level 2：综述层",
+      "priority": 21,
+      "one_sentence_summary": "通过增材制造技术，在铝合金中引入纳米级析出相和特殊界面结构，使其在500°C高温下仍保持高强度，解决了传统铝合金高温软化的问题。",
+      "research_problem": "传统铝合金在高温（如500°C）下析出相粗化导致强度急剧下降，限制了其在航空航天等高温场景的应用。该论文试图通过增材制造工艺调控微观组织，开发耐高温铝合金。",
+      "core_mechanism": "增材制造快速凝固产生高密度位错和过饱和固溶体，后续热处理中析出纳米级热稳定析出相（如Al₂Cu或Al₃Sc），这些析出相与基体共格或半共格，有效钉扎位错和晶界，抑制高温下晶粒长大和析出相粗化，从而保持强度。",
+      "materials_knowledge": "该论文涉及固态相变中的脱溶分解和析出强化，以及位错与界面的交互作用。具体对应知识点：脱溶分解、G-P区、共格/半共格界面、Orowan强化、Zener钉扎。",
+      "exam_points": "脱溶分解与G-P区，共格/半共格界面，Orowan强化",
+      "engineering_value": "可用于制造航空航天发动机部件、汽车涡轮增压器等高温结构件。目前处于实验室验证阶段，距离产业化还需解决增材制造工艺稳定性和成本问题。",
+      "learning_order": "先复习教材中固态相变章节的脱溶分解和G-P区概念，再理解析出相与位错的交互作用（Orowan强化），最后思考增材制造快速凝固如何影响析出相尺寸分布。",
+      "score": 8,
+      "key_terms": [
+        "Additive manufacturing (增材制造) — 逐层堆积材料的制造技术，可产生非平衡微观组织。",
+        "Precipitation hardening (析出强化) — 通过细小弥散析出相阻碍位错运动提高强度。",
+        "Coherent interface (共格界面) — 析出相与基体晶格连续匹配，界面能低，热稳定性好。"
+      ],
+      "score_breakdown": {
+        "材料基础价值": 8,
+        "微观机理深度": 9,
+        "工程应用价值": 7,
+        "考研大纲相关度": 8,
+        "前沿学术价值": 9
+      },
+      "target_knowledge_mapping": {
+        "chapter_name": "固态相变与前沿物理基础",
+        "specific_concept": "脱溶分解、G-P区、共格/半共格界面",
+        "academic_reason": "论文通过增材制造实现纳米析出相，其形成机制属于脱溶分解，析出相与基体的界面关系为共格或半共格，这些是固态相变章节的核心概念。"
+      }
+    },
+    {
+      "title": "Depth-dependent stability of nanoscale precipitates under transient non-equilibrium thermal fields",
+      "link": "https://www.sciencedirect.com/science/article/pii/S135964622600326X?dgcid=rss_sd_all",
+      "source": "Scripta Materialia",
+      "doi": "",
+      "publisher": "Elsevier",
+      "category": "Level 3：Acta层",
+      "priority": 31,
+      "one_sentence_summary": "这篇论文研究了在快速加热或冷却条件下，材料内部不同深度处的纳米析出相（比如小颗粒）会表现出不同的稳定性，有的会溶解，有的会粗化，这取决于温度场的变化。",
+      "research_problem": "论文试图解决在非平衡热场（如激光加热、快速淬火）中，纳米析出相在不同深度下的稳定性问题。这很重要，因为实际工程中材料常经历瞬态热过程，析出相的稳定性直接影响材料性能。",
+      "core_mechanism": "在瞬态非平衡热场中，温度梯度导致不同深度处扩散速率和过饱和度不同。浅层温度高，析出相可能快速溶解或粗化；深层温度低，析出相可能更稳定。这涉及扩散控制的形核与长大机制，以及界面能驱动的Ostwald熟化。",
+      "materials_knowledge": "target_knowledge_mapping 中匹配了固态相变与前沿物理基础章节中的脱溶分解和G-P区概念。论文研究的纳米析出相稳定性本质上是脱溶分解的逆过程或后续粗化，与G-P区的形成和溶解类似，都受扩散和界面能控制。",
+      "exam_points": "脱溶分解、G-P区、扩散控制的形核与长大",
+      "engineering_value": "未来可用于优化热处理工艺，比如通过控制热场梯度来调控析出相分布，提高材料高温性能。目前仍处于基础研究阶段，距离产业化还需进一步验证。",
+      "learning_order": "先复习教材中脱溶分解和G-P区的概念，理解形核与长大动力学；再读论文中关于温度梯度对析出相稳定性的影响；最后思考如何利用非平衡热场设计材料微观结构。",
+      "score": 8,
+      "key_terms": [
+        "Nanoscale precipitates (纳米析出相) — 材料中尺寸在纳米级的第二相颗粒，通过脱溶分解形成，影响强度。",
+        "Transient non-equilibrium thermal fields (瞬态非平衡热场) — 快速变化的温度场，如激光加热，导致扩散和相变偏离平衡。",
+        "Ostwald ripening (Ostwald熟化) — 小颗粒溶解、大颗粒长大的过程，由界面能驱动，是析出相粗化的主要机制。"
+      ],
+      "score_breakdown": {
+        "材料基础价值": 8,
+        "微观机理深度": 9,
+        "工程应用价值": 7,
+        "考研大纲相关度": 8,
+        "前沿学术价值": 8
+      },
+      "target_knowledge_mapping": {
+        "chapter_name": "固态相变与前沿物理基础",
+        "specific_concept": "脱溶分解、G-P区",
+        "academic_reason": "论文研究的纳米析出相在非平衡热场下的稳定性，本质上是脱溶分解的逆过程或后续粗化行为，与G-P区的形成和溶解类似，均受扩散和界面能控制，属于固态相变中形核与长大范畴。"
+      }
+    }
+  ]
+}

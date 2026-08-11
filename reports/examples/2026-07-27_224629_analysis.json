@@ -1,0 +1,176 @@
+﻿{
+  "generated_at": "2026-07-27T22:47:28",
+  "count": 5,
+  "papers": [
+    {
+      "title": "Atomic mechanism of topologically close-packed phases twinning transformation in Ni-based single crystal superalloys during creep",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1359645426006750?dgcid=rss_sd_all",
+      "source": "Acta Materialia",
+      "doi": "",
+      "publisher": "Elsevier",
+      "category": "Level 3：Acta层",
+      "priority": 30,
+      "one_sentence_summary": "这篇论文研究了镍基单晶高温合金在高温蠕变过程中，一种特殊相（拓扑密排相）通过孪生方式发生相变的原子尺度机制。",
+      "research_problem": "镍基单晶高温合金在高温服役时，会析出有害的拓扑密排相（TCP相），导致性能下降。论文试图揭示TCP相在蠕变过程中如何通过孪生转变形成，从而为抑制TCP相或调控其形貌提供理论依据。",
+      "core_mechanism": "在高温蠕变应力下，TCP相内部发生孪生变形，即晶体的一部分相对于另一部分沿特定晶面发生均匀切变，形成孪晶。这种孪生转变改变了TCP相的晶体结构和取向，进而影响其与基体的界面关系及后续相变路径。",
+      "materials_knowledge": "论文核心涉及孪生（第5章）和固态相变（第6章）。孪生是塑性变形的一种方式，与滑移不同，它使晶体产生对称的取向关系。TCP相的孪生转变属于固态相变中的形核与长大过程，但以孪生为机制，涉及应变能和界面能的变化。",
+      "exam_points": "孪生（孪晶、孪生变形与滑移的区别），固态相变形核与长大（应变能、界面能的影响），相变中的晶体学取向关系",
+      "engineering_value": "通过理解TCP相的孪生转变机制，可以设计合金成分或热处理工艺来抑制有害TCP相的析出，或使其转变为更无害的形态，从而提高高温合金的蠕变寿命。目前仍处于机理研究阶段，距离产业化应用还需进一步验证和工艺优化。",
+      "learning_order": "先复习《材料科学基础》中孪生的概念（第5章），理解孪生与滑移的区别；再阅读论文中TCP相孪生的原子尺度观察；最后思考孪生如何影响相变路径和材料性能。",
+      "score": 8,
+      "key_terms": [
+        "Topologically close-packed phase (拓扑密排相) — 一种原子排列紧密、结构复杂的相，常在高温合金中析出，损害力学性能。",
+        "Twinning (孪生) — 晶体塑性变形的一种方式，通过均匀切变使晶体形成镜面对称的孪晶关系。",
+        "Creep (蠕变) — 材料在高温下承受恒定应力时发生的缓慢塑性变形。"
+      ],
+      "score_breakdown": {
+        "材料基础价值": 8,
+        "微观机理深度": 9,
+        "工程应用价值": 7,
+        "考研大纲相关度": 7,
+        "前沿学术价值": 9
+      },
+      "target_knowledge_mapping": {
+        "chapter_name": "无对应基础知识点",
+        "specific_concept": "无对应基础知识点",
+        "academic_reason": "模型输出的章节不在标准知识点列表中，已按规则判定为无对应基础知识点。"
+      }
+    },
+    {
+      "title": "The contribution of grain boundary complexions to the Taylor-Quinney coefficient in Cu-Zr polycrystals",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1359645426006415?dgcid=rss_sd_all",
+      "source": "Acta Materialia",
+      "doi": "",
+      "publisher": "Elsevier",
+      "category": "Level 3：Acta层",
+      "priority": 30,
+      "one_sentence_summary": "这篇论文研究了晶界的不同结构状态（即晶界 complexion）如何影响金属塑性变形时机械能转化为热量的比例（Taylor-Quinney系数），发现晶界结构越复杂，转化效率越高。",
+      "research_problem": "论文试图解决如何从微观结构角度预测和调控金属塑性变形中的热-力耦合行为，这对于理解材料在高速变形或疲劳过程中的能量耗散和温升至关重要。",
+      "core_mechanism": "晶界 complexion（如非平衡晶界、有序晶界等）通过影响位错与晶界的交互作用（如位错吸收、发射、滑移传递）改变塑性变形过程中的能量存储与耗散，从而调节Taylor-Quinney系数。",
+      "materials_knowledge": "该论文主要涉及晶界结构（面缺陷）对塑性变形能量分配的影响，对应知识点为线缺陷与面缺陷中的晶界理论，以及塑性变形中的加工硬化和能量耗散。",
+      "exam_points": "晶界结构类型（共格/半共格/非共格界面）对位错运动的影响，Taylor-Quinney系数的物理意义，塑性变形中能量转化与晶界的关系",
+      "engineering_value": "未来可用于设计高能量吸收或低温升的金属材料，例如航空航天结构件或高速切削刀具。目前处于基础研究阶段，距离产业化较远。",
+      "learning_order": "先复习《材料科学基础》中晶界结构与位错交互作用章节，再阅读论文中关于晶界complexion对Taylor-Quinney系数影响的实验与模拟部分，最后思考如何通过晶界工程调控材料的热-力性能。",
+      "score": 8,
+      "key_terms": [
+        "Grain boundary complexion (晶界结构状态) — 指晶界在原子尺度上的不同结构相，如无序、有序、非平衡等，影响晶界性能。",
+        "Taylor-Quinney coefficient (Taylor-Quinney系数) — 塑性变形中转化为热量的机械功比例，通常约为0.9，但受微观结构影响。",
+        "Cu-Zr polycrystals (铜锆多晶) — 一种模型合金，用于研究晶界结构对力学行为的影响。"
+      ],
+      "score_breakdown": {
+        "材料基础价值": 8,
+        "微观机理深度": 9,
+        "工程应用价值": 6,
+        "考研大纲相关度": 7,
+        "前沿学术价值": 8
+      },
+      "target_knowledge_mapping": {
+        "chapter_name": "线缺陷与面缺陷（位错与界面理论）",
+        "specific_concept": "晶界、共格/半共格/非共格界面",
+        "academic_reason": "论文核心是研究晶界complexion（即晶界的原子结构状态）对Taylor-Quinney系数的影响，这直接关联到晶界作为面缺陷在塑性变形中的作用，属于线缺陷与面缺陷章节中晶界理论的具体应用。"
+      }
+    },
+    {
+      "title": "Substructure-mediated precursor stage of martensite decomposition in a β-rich α+β-titanium alloy",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1359646226003350?dgcid=rss_sd_all",
+      "source": "Scripta Materialia",
+      "doi": "",
+      "publisher": "Elsevier",
+      "category": "Level 3：Acta层",
+      "priority": 31,
+      "one_sentence_summary": "这篇论文发现，在富β相的α+β钛合金中，马氏体分解前会先形成一种亚结构，这种亚结构为后续分解提供了形核位置，从而影响最终的组织和性能。",
+      "research_problem": "论文试图揭示马氏体分解的早期阶段机制，特别是亚结构如何促进分解过程。这对于理解钛合金的热处理和组织控制很重要，因为马氏体分解直接影响合金的力学性能。",
+      "core_mechanism": "马氏体分解前，先通过位错和界面等缺陷形成亚结构（如位错缠结或亚晶界），这些亚结构作为非均匀形核点，降低形核功，促进后续脱溶分解或相变。",
+      "materials_knowledge": "论文涉及马氏体相变和脱溶分解，对应知识点为固态相变中的形核与长大、脱溶分解、G-P区等。亚结构介导的形核类似于非均匀形核，与晶体缺陷（位错、界面）相关。",
+      "exam_points": "固态相变与前沿物理基础：形核与长大、脱溶分解、马氏体相变；线缺陷与面缺陷：位错、界面作为形核位置",
+      "engineering_value": "通过控制亚结构（如预变形或热处理）可调控马氏体分解路径，优化钛合金的强度-塑性匹配。目前处于基础研究阶段，距离产业化还需验证工艺稳定性和成本。",
+      "learning_order": "先复习固态相变中形核与长大理论（特别是非均匀形核），再理解马氏体相变和脱溶分解，最后阅读论文中关于亚结构介导的机制，思考如何利用缺陷调控相变。",
+      "score": 8,
+      "key_terms": [
+        "Martensite decomposition (马氏体分解) — 马氏体在回火或时效过程中分解为平衡相的过程，涉及原子扩散和相变。",
+        "Substructure (亚结构) — 晶体内部由位错、亚晶界等构成的微观组织，可作为非均匀形核位置。",
+        "Precursor stage (前驱阶段) — 相变发生前的准备阶段，如形核前的结构起伏或成分起伏。"
+      ],
+      "score_breakdown": {
+        "材料基础价值": 8,
+        "微观机理深度": 9,
+        "工程应用价值": 7,
+        "考研大纲相关度": 8,
+        "前沿学术价值": 8
+      },
+      "target_knowledge_mapping": {
+        "chapter_name": "固态相变与前沿物理基础",
+        "specific_concept": "形核与长大、脱溶分解、马氏体相变",
+        "academic_reason": "论文研究马氏体分解的早期阶段，涉及形核与长大机制，亚结构介导的形核属于非均匀形核，与脱溶分解中G-P区形成类似，属于固态相变范畴。"
+      }
+    },
+    {
+      "title": "Dual-particle modulation enables superior strength-ductility synergy in aluminum matrix composites",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1359646226003386?dgcid=rss_sd_all",
+      "source": "Scripta Materialia",
+      "doi": "",
+      "publisher": "Elsevier",
+      "category": "Level 3：Acta层",
+      "priority": 31,
+      "one_sentence_summary": "通过在铝基体中同时添加微米级和纳米级两种不同尺寸的增强颗粒，利用多尺度强化机制协同作用，同时提高了材料的强度和塑性。",
+      "research_problem": "传统金属基复合材料往往强度高但塑性差，如何同时获得高强度和高塑性是材料科学中的难题。这篇论文试图通过双颗粒调控策略解决强度-塑性倒置问题。",
+      "core_mechanism": "微米级颗粒通过Orowan强化和载荷传递提高强度，纳米级颗粒通过阻碍位错运动（Orowan强化）和细化晶粒（Hall-Petch强化）提高强度，同时纳米颗粒促进位错存储和均匀变形，延缓颈缩，从而保持塑性。",
+      "materials_knowledge": "该论文主要涉及Orowan强化（位错绕过不可变形颗粒）和Hall-Petch关系（晶界强化），属于第5章材料的塑性变形、力学性能与再结晶中的强化机制。",
+      "exam_points": "Orowan强化机制，Hall-Petch关系，加工硬化与塑性变形",
+      "engineering_value": "该策略可用于开发高强高塑的轻质铝基复合材料，应用于航空航天、汽车等领域。目前处于实验室研究阶段，距离产业化还需优化制备工艺和降低成本。",
+      "learning_order": "先复习教材中位错与强化机制（Orowan强化、Hall-Petch关系），再理解论文中双颗粒的协同作用，最后思考如何通过微观结构设计平衡强度与塑性。",
+      "score": 8,
+      "key_terms": [
+        "Orowan强化 (Orowan strengthening) — 位错绕过不可变形颗粒时所需应力增加，提高强度。",
+        "Hall-Petch关系 (Hall-Petch relationship) — 晶粒尺寸越小，材料强度越高。",
+        "强度-塑性协同 (Strength-ductility synergy) — 同时提高强度和塑性的材料设计目标。"
+      ],
+      "score_breakdown": {
+        "材料基础价值": 8,
+        "微观机理深度": 9,
+        "工程应用价值": 7,
+        "考研大纲相关度": 8,
+        "前沿学术价值": 8
+      },
+      "target_knowledge_mapping": {
+        "chapter_name": "无对应基础知识点",
+        "specific_concept": "无对应基础知识点",
+        "academic_reason": "模型输出的章节不在标准知识点列表中，已按规则判定为无对应基础知识点。"
+      }
+    },
+    {
+      "title": "Light, strong, and multifunctional copper microlattices via nano-oxide modulation in laser additive manufacturing",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126003044?dgcid=rss_sd_all",
+      "source": "Materials Today",
+      "doi": "",
+      "publisher": "Elsevier",
+      "category": "Level 2：综述层",
+      "priority": 21,
+      "one_sentence_summary": "通过在激光增材制造中调控纳米氧化物，制备出轻质、高强且多功能的铜微点阵材料。",
+      "research_problem": "传统铜材料难以同时实现轻质、高强度和多功能性，该论文试图通过微点阵结构和纳米氧化物调控解决这一矛盾，对航空航天、电子器件等领域有重要意义。",
+      "core_mechanism": "激光增材制造过程中，纳米氧化物颗粒（如氧化铜）在铜基体中均匀分布，通过Orowan强化机制阻碍位错运动，同时微点阵结构提供轻质特性，实现强度与密度的优化。",
+      "materials_knowledge": "对应知识点：Orowan强化（第5章）。纳米氧化物颗粒作为不可变形第二相，位错绕过颗粒留下位错环，从而强化材料。",
+      "exam_points": "Orowan强化机制，位错与第二相颗粒的交互作用，Hall-Petch关系（晶界强化）",
+      "engineering_value": "可用于轻量化结构件（如航空航天支架）、高效散热器件（铜的高导热性），目前处于实验室阶段，距离产业化需解决成本和大尺寸制造问题。",
+      "learning_order": "先复习《材料科学基础》中位错强化机制（Orowan强化），再阅读论文中纳米氧化物对位错运动的阻碍作用，最后思考如何通过微点阵设计进一步优化性能。",
+      "score": 8,
+      "key_terms": [
+        "Orowan强化 (Orowan strengthening) — 位错绕过不可变形第二相颗粒留下位错环的强化机制",
+        "微点阵 (microlattice) — 周期性多孔结构，实现轻质与高比强度",
+        "激光增材制造 (laser additive manufacturing) — 逐层熔化粉末构建三维结构的技术"
+      ],
+      "score_breakdown": {
+        "材料基础价值": 8,
+        "微观机理深度": 7,
+        "工程应用价值": 9,
+        "考研大纲相关度": 6,
+        "前沿学术价值": 8
+      },
+      "target_knowledge_mapping": {
+        "chapter_name": "材料的塑性变形、力学性能与再结晶",
+        "specific_concept": "Orowan强化",
+        "academic_reason": "论文通过纳米氧化物颗粒阻碍位错运动实现强化，符合Orowan强化机制中位错绕过不可变形第二相颗粒的经典理论。"
+      }
+    }
+  ]
+}
