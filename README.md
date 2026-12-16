@@ -126,8 +126,12 @@ Material-Paper-Radar/
 │   ├── test_sources.py     # 信源加载、RSS 解析、去重测试
 │   └── test_term_enhancer.py  # 术语匹配测试
 ├── reports/                # 生成的报告（日报、JSON、CSV）
+├── .dsh/skills/            # DSH 可复用工作流技能
+├── AGENTS.md               # 开发守则与修改边界
 ├── docs/
 │   ├── project_overview.md # 项目详细说明
+│   ├── architecture.md     # 模块依赖、职责与数据流
+│   ├── data_schema.md      # 数据结构与持久化规范
 │   └── VERSIONING.md       # 版本管理约定
 ├── CHANGELOG.md            # 版本变更记录
 └── LICENSE                 # MIT 许可证
@@ -153,6 +157,13 @@ Material-Paper-Radar/
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+## 开发文档
+
+- [AGENTS.md](AGENTS.md)：开发守则、修改边界与测试要求
+- [docs/architecture.md](docs/architecture.md)：模块依赖、职责、数据流与关键接口
+- [docs/data_schema.md](docs/data_schema.md)：核心数据结构、字段约束与兼容规则
+- `.dsh/skills/`：可复用工作流（`add-paper-source`、`maintain-knowledge-base`、`regression-test`）
 
 ## 版本管理
 

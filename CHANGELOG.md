@@ -8,6 +8,8 @@
 
 - 建立版本管理约定（[docs/VERSIONING.md](docs/VERSIONING.md)）与变更记录（本文件）。
 - 接入 GitHub 远端 `origin`，`main` 跟踪 `origin/main`。
+- 新增开发规范 [AGENTS.md](AGENTS.md)、[docs/architecture.md](docs/architecture.md) 与 [docs/data_schema.md](docs/data_schema.md)。
+- 新增 `.dsh/skills/` 项目技能：`add-paper-source`、`maintain-knowledge-base`、`regression-test`。
 
 ### 变更
 
