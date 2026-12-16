@@ -29,7 +29,7 @@
 
 ## 系统架构
 
-`	ext
+```text
 arXiv API + 期刊 RSS
         │
         ▼
@@ -46,7 +46,7 @@ arXiv API + 期刊 RSS
         │
         ▼
    报告生成（Markdown 日报 + JSON + CSV）
-`
+```
 
 ## 项目成果
 
@@ -69,24 +69,24 @@ arXiv API + 期刊 RSS
 ### 安装与运行
 
 1. 克隆仓库
-`ash
-git clone https://github.com/your-username/Material-Paper-Radar.git
+```bash
+git clone https://github.com/Phoenix-07711B0x/Material-Paper-Radar.git
 cd Material-Paper-Radar
-`
+```
 
 2. 复制环境配置模板并填写 API Key
-`ash
+```bash
 cp .env.example .env
 # 编辑 .env，填入你的 DeepSeek API Key
-`
+```
 
 3. 运行（Windows 双击 run.bat，或命令行执行）
-`ash
+```bash
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 python main.py
-`
+```
 
 ### 配置说明
 
@@ -98,12 +98,12 @@ python main.py
 | DEEPSEEK_MODEL | deepseek-v4-flash | LLM 模型名称 |
 | ARXIV_MAX_RESULTS | 8 | 候选论文数量 |
 | REPORT_TOP_N | 5 | 日报最终保留论文数 |
-| JOURNAL_SOURCES_ENABLED | 	rue | 是否启用期刊 RSS |
+| JOURNAL_SOURCES_ENABLED | true | 是否启用期刊 RSS |
 | JOURNAL_MAX_RESULTS_PER_SOURCE | 2 | 每个期刊信源最大抓取数 |
 
 ## 项目结构
 
-`	ext
+```text
 Material-Paper-Radar/
 ├── main.py                 # 主流程编排
 ├── fetch_arxiv.py          # arXiv API 抓取
@@ -128,7 +128,7 @@ Material-Paper-Radar/
 ├── reports/                # 生成的报告（日报、JSON、CSV）
 └── docs/
     └── project_overview.md # 项目详细说明
-`
+```
 
 ## 日报字段
 
@@ -147,9 +147,9 @@ Material-Paper-Radar/
 
 ## 测试
 
-`ash
-python -m pytest tests/ -v
-`
+```bash
+python -m unittest discover -s tests -v
+```
 
 ## License
 
