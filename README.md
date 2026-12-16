@@ -126,8 +126,11 @@ Material-Paper-Radar/
 │   ├── test_sources.py     # 信源加载、RSS 解析、去重测试
 │   └── test_term_enhancer.py  # 术语匹配测试
 ├── reports/                # 生成的报告（日报、JSON、CSV）
-└── docs/
-    └── project_overview.md # 项目详细说明
+├── docs/
+│   ├── project_overview.md # 项目详细说明
+│   └── VERSIONING.md       # 版本管理约定
+├── CHANGELOG.md            # 版本变更记录
+└── LICENSE                 # MIT 许可证
 ```
 
 ## 日报字段
@@ -150,6 +153,14 @@ Material-Paper-Radar/
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+## 版本管理
+
+项目使用 Git 管理版本，稳定主线为 `main`。
+
+- 变更记录：[CHANGELOG.md](CHANGELOG.md)
+- 分支、提交与发布约定：[docs/VERSIONING.md](docs/VERSIONING.md)
+- 当前发布版本：`v0.1.0`
 
 ## License
 
