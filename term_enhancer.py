@@ -284,7 +284,7 @@ def render_stable_node(term: str, index: int, nodes: Dict[str, dict]) -> List[st
     meta = nodes.get(term, {})
     importance = int(meta.get("importance", 1))
     lines = [
-        f"{index}. {term} {stars(importance)}",
+        f"{index}. {term}",
         "",
         "教材定义：",
         meta.get("definition", "待复核。"),
@@ -297,42 +297,16 @@ def render_stable_node(term: str, index: int, nodes: Dict[str, dict]) -> List[st
     if importance <= 3:
         lines.extend(
             [
-                "一句说明：",
-                meta.get("memorization", "待复核。"),
-                "",
                 "--------------------------------",
                 "",
             ]
         )
         return lines
 
-    lines.extend(
-        [
-            "考研背诵版：",
-            meta.get("memorization", "待复核。"),
-            "",
-        ]
-    )
-    if importance >= 5:
-        lines.extend(
-            [
-        "重要程度：",
-                stars(importance),
-        "",
-            ]
-        )
-
     children = meta.get("children", []) or []
     if children:
         limit = 10 if importance >= 5 else 5
         lines.extend(["核心分类/子知识点：", *[f"- {child}" for child in children[:limit]], ""])
-    key_concepts = [item for item in (meta.get("related", []) or []) if item in nodes]
-    if key_concepts and importance >= 5:
-        lines.extend(["关键概念：", *[f"- {item}" for item in key_concepts[:8]], ""])
-    exam = meta.get("exam_points", []) or []
-    if exam:
-        limit = 8 if importance >= 5 else 3
-        lines.extend(["常考内容：", *[f"- {item}" for item in exam[:limit]], ""])
     related = meta.get("related", []) or []
     if related:
         lines.extend(["关联知识：", "、".join(related), ""])
@@ -358,9 +332,6 @@ def render_frontier_blocks(nodes: List[dict]) -> List[str]:
                 "",
                 "对应教材知识：",
                 " → ".join(mapped) if mapped else "待映射",
-                "",
-                "考研关联：",
-                "★★★★★" if mapped else "★★☆☆☆",
                 "",
                 "审核状态：",
                 node.get("status", "pending_review"),

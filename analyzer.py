@@ -19,7 +19,7 @@ SCORE_KEYS = (
     "材料基础价值",
     "微观机理深度",
     "工程应用价值",
-    "考研大纲相关度",
+    "基础理论相关度",
     "前沿学术价值",
 )
 
@@ -50,7 +50,7 @@ STANDARD_KNOWLEDGE_LIST = """
 6. 固态相变与前沿物理基础：形核与长大、应变能、脱溶分解、G-P区、调幅分解、共析转变、珠光体、马氏体相变、贝氏体、能带理论、介电与磁学性质。
 """.strip()
 
-SYSTEM_PROMPT = "你是一个严格的材料科学论文分类与考研学术解析器，只输出可解析 JSON。"
+SYSTEM_PROMPT = "你是一个严格的材料科学论文分类与学术解析器，只输出可解析 JSON。"
 
 OUTPUT_FORMAT_WARNING = """
 【OUTPUT FORMAT WARNING】:
@@ -146,7 +146,8 @@ class PaperAnalysis(BaseModel):
         fixed: Dict[str, int] = {}
         for key in SCORE_KEYS:
             try:
-                score = int(value.get(key, 0))
+                raw_score = value.get(key, value.get("考研大纲相关度", 0) if key == "基础理论相关度" else 0)
+                score = int(raw_score)
             except (TypeError, ValueError):
                 score = 0
             fixed[key] = max(0, min(score, 100))
@@ -244,7 +245,7 @@ def build_screening_prompt(papers: List[Paper], top_n: int) -> str:
 
 def build_deep_prompt(paper: Paper) -> str:
     return f"""
-你是一个严格的材料科学论文分类与考研学术解析器。
+你是一个严格的材料科学论文分类与学术解析器。
 请阅读以下论文的标题和摘要：
 【标题】：{paper.title}
 【来源】：{getattr(paper, "source", "")}
@@ -265,7 +266,7 @@ def build_deep_prompt(paper: Paper) -> str:
   "research_problem": "这篇论文试图解决什么问题，为什么重要",
   "core_mechanism": "只用标准材料科学基础语言解释微观机理；不要引入电化学、腐蚀、催化知识映射",
   "materials_knowledge": "围绕 target_knowledge_mapping 写教材知识点对齐说明；如果无对应基础知识点，则说明无法强行映射",
-  "exam_points": "严格围绕两校融合标准知识点列表，列出最多3个考研可学习点；无对应则写无对应基础知识点",
+  "exam_points": "兼容旧数据的字段，列出最多3个相关材料基础理论要点；无对应则写无对应基础知识点",
   "engineering_value": "未来应用场景、改进点、距离产业化多远",
   "learning_order": "建议学习顺序：先看什么教材概念，再看论文哪个机制，最后思考什么问题",
   "key_terms": ["英文术语 (中文翻译) — 一句话结合教材概念的解释"],
@@ -273,7 +274,7 @@ def build_deep_prompt(paper: Paper) -> str:
     "材料基础价值": 0,
     "微观机理深度": 0,
     "工程应用价值": 0,
-    "考研大纲相关度": 0,
+    "基础理论相关度": 0,
     "前沿学术价值": 0
   }},
   "target_knowledge_mapping": {{

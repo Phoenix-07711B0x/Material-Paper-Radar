@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import unittest
 
-from term_enhancer import extract_terms_from_text, load_stable_knowledge, load_term_definitions, map_frontier_to_stable, term_stats
+from term_enhancer import extract_terms_from_text, load_stable_knowledge, load_term_definitions, map_frontier_to_stable, render_frontier_blocks, render_stable_node, term_stats
 
 
 class TermEnhancerTests(unittest.TestCase):
@@ -55,6 +55,23 @@ class TermEnhancerTests(unittest.TestCase):
         mapped = map_frontier_to_stable("Lomer-Cottrell Lock")
         self.assertIn("晶体缺陷", mapped)
         self.assertIn("位错", mapped)
+
+    def test_hide_study_only_knowledge_fields(self) -> None:
+        nodes = {
+            "知识": {"definition": "定义内容", "chapter": "章节内容", "importance": 5,
+                     "memorization": "背诵内容", "exam_points": ["隐藏考点"],
+                     "children": ["子节点"], "related": ["子节点"]},
+            "子节点": {"definition": "子节点定义"},
+        }
+        rendered = "\n".join(render_stable_node("知识", 1, nodes))
+        for hidden in ("★", "☆", "重要程度", "考研", "关键概念", "常考内容", "背诵内容", "隐藏考点"):
+            self.assertNotIn(hidden, rendered)
+        for visible in ("定义内容", "章节内容", "关联知识", "知识树展开", "子节点"):
+            self.assertIn(visible, rendered)
+        frontier = "\n".join(render_frontier_blocks([{"name": "前沿术语", "mapped_stable": ["知识"]}]))
+        self.assertIn("对应教材知识", frontier)
+        self.assertNotIn("考研", frontier)
+        self.assertNotIn("★", frontier)
 
 
 if __name__ == "__main__":

@@ -105,7 +105,7 @@ main()
 - 初筛 prompt：返回 `{"papers":[{title, link, keep, screening_score, reason}]}`；最高 keep `top_n`，按 link 映射回原 `Paper`；筛查只截取每篇 summary 的前 1200 字符。
 - 深度分析 prompt：返回单个 JSON object，包含 `one_sentence_summary`、`research_problem`、`core_mechanism`、`materials_knowledge`、`exam_points`、`engineering_value`、`learning_order`、`score`、`key_terms`、`score_breakdown`、`target_knowledge_mapping` 及标题/链接等字段。
 - `KnowledgeMapping.chapter_name` 必须命中 `ALLOWED_CHAPTERS`（6 个"两校融合"章节名 + `无对应基础知识点`）；不命中会整体降级为无对应并覆盖 `specific_concept` 与 `academic_reason`。
-- 评分：`score` 整数 0..100；`score_breakdown` 固定五键（材料基础价值/微观机理深度/工程应用价值/考研大纲相关度/前沿学术价值），每项 clamp 0..100；`score` 为 0/缺省时用 breakdown 均值回填（`round`）。
+- 评分：`score` 整数 0..100；`score_breakdown` 固定五键（材料基础价值/微观机理深度/工程应用价值/基础理论相关度/前沿学术价值），每项 clamp 0..100；旧版对应评分键可兼容读取；`score` 为 0/缺省时用 breakdown 均值回填（`round`）。
 - `key_terms` 最多保留 5 个去空白后的非空项；文本字段经 `normalize_text` 把 list/dict 等归一化成中文逗号连接的字符串。
 - 所有 `analyze_one_paper` 异常被捕获后返回 `fallback()`；**当前 fallback 没有任何状态字段**，且会被 main 当作正常分析记录写入 seen。`analyze_one_paper` 对模型返回的 title/link/source/doi/publisher/category/priority 只做 `setdefault`，模型值优先。
 
@@ -119,7 +119,7 @@ main()
   - `analyzer.ALLOWED_CHAPTERS`：两校融合分析映射白名单（6 章 + 无对应），用于限制 LLM 输出；
   - `config/knowledge_tree_sjtu.json`：教材 10 章大纲树（26 个子节点），当前无 Python 代码加载；stable 节点 chapter 字段用"第 N 章 …" 教材章节名。
   两者的章节名交集为空不是 bug，但容易混淆；**未经产品确认不要强行统一**。
-- 稳定节点渲染：`importance <=3` 只输出定义/章节/一句说明；`4` 输出背诵版与部分子节点/常考；`5` 额外输出重要程度、关键概念、更多子节点/常考、深度 2 的知识树；`render_material_tree_for_text` 根据命中 stable 节点的 chapter 子串硬编码映射到根节点（晶体缺陷/晶体结构/扩散/凝固/相图/固态相变/强化机制/回复/再结晶），最多展示前 4 个根、深度 3。
+- 稳定节点渲染：`importance <=3` 输出定义和章节；`4` 输出部分子节点与关联知识；`5` 展示更多子节点与深度 2 的知识树。等级与旧学习辅助字段保留在知识库内，日报隐藏其展示。`render_material_tree_for_text` 根据命中 stable 节点的 chapter 子串硬编码映射到根节点（晶体缺陷/晶体结构/扩散/凝固/相图/固态相变/强化机制/回复/再结晶），最多展示前 4 个根、深度 3。
 
 ## 6. 输入、输出与持久化归属
 

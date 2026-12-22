@@ -105,7 +105,7 @@
 | `score_breakdown` | `dict[str,int]` | 五个固定键各 0 | before validator：非 dict→全 0；只保留 `SCORE_KEYS` 五键；`int(value.get(key,0))` 失败取 0，然后 clamp 0..100；多余键被丢弃 |
 | `target_knowledge_mapping` | `KnowledgeMapping` | `KnowledgeMapping()` | 缺失时默认全无对应映射 |
 
-`SCORE_KEYS` 固定顺序：`材料基础价值`、`微观机理深度`、`工程应用价值`、`考研大纲相关度`、`前沿学术价值`。
+`SCORE_KEYS` 固定顺序：`材料基础价值`、`微观机理深度`、`工程应用价值`、`基础理论相关度`、`前沿学术价值`。读取旧版分析时，旧评分键兼容映射到基础理论相关度。
 
 > `PaperAnalysis` 使用 Pydantic v2 默认 extra 行为（忽略未知字段）；读取旧 analysis JSON 时缺失字段由默认值补齐。当前 `analyze_one_paper` 会 `setdefault` 来源字段，`fallback()` 使用失败占位文本、`score=0`、`score_breakdown` 全 0、`target_knowledge_mapping=KnowledgeMapping(**DEFAULT_MAPPING)`。**fallback 目前没有 status 字段**，与成功结果无法仅凭 schema 区分（P0-3 待修）。
 
@@ -138,12 +138,12 @@
 |---|---|---|
 | `name` | str | 与 key 相同；value 内也有冗余 name |
 | `definition` | str | 教材定义/整理定义 |
-| `memorization` | str | 背诵版 |
+| `memorization` | str | 旧版学习说明，隐藏于日报 |
 | `chapter` | str | "第 N 章 …" 教材章节名；当前来自 10 章 |
-| `importance` | int | 当前 2/3/4/5 = 1/24/67/68；渲染按 ≥4、≥5 分级展示，越界未校验 |
+| `importance` | int | 当前 2/3/4/5 = 1/24/67/68；用于内部排序和展开深度，日报隐藏星级 |
 | `children` | list[str] | 子知识点；引用不到节点时渲染仍显示纯文本。当前有 1 个悬空：`晶粒细化` |
 | `related` | list[str] | 关联知识；当前 73 个名字不是 stable 节点（只展示文本，允许但需知悉） |
-| `exam_points` | list[str] | 常考内容 |
+| `exam_points` | list[str] | 旧版学习要点，隐藏于日报 |
 | `aliases` | list[str] | 别名（含英文）；别名索引对大小写不敏感，当前 `grain growth` 同时属于"晶体长大"和"晶粒长大"→后遍历覆盖，属已知数据问题 |
 | `source` | str | 来源说明 |
 | `status` | str | 当前全部 `reviewed_base` |
